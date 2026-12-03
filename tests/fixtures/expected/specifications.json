@@ -1,0 +1,123 @@
+[
+  {
+    "validTime": "2026-09-26T18:00:00+09:00",
+    "advancedHours": 0,
+    "lat": 23.2,
+    "lon": 126.9,
+    "circleRadiusKm": null,
+    "pressureHpa": 990,
+    "maxWindMs": 30,
+    "stormWarning": [
+      {
+        "area": "全域",
+        "rangeKm": 55
+      }
+    ],
+    "galeWarning": [
+      {
+        "area": "南西",
+        "rangeKm": 280
+      },
+      {
+        "area": "北東",
+        "rangeKm": 220
+      }
+    ]
+  },
+  {
+    "validTime": "2026-09-27T06:00:00+09:00",
+    "advancedHours": 12,
+    "lat": 24,
+    "lon": 127.3,
+    "circleRadiusKm": 65,
+    "pressureHpa": 985,
+    "maxWindMs": 30,
+    "stormWarning": [
+      {
+        "area": "全域",
+        "rangeKm": 120
+      }
+    ],
+    "galeWarning": []
+  },
+  {
+    "validTime": "2026-09-27T18:00:00+09:00",
+    "advancedHours": 24,
+    "lat": 25.1,
+    "lon": 128.2,
+    "circleRadiusKm": 95,
+    "pressureHpa": 975,
+    "maxWindMs": 35,
+    "stormWarning": [
+      {
+        "area": "全域",
+        "rangeKm": 165
+      }
+    ],
+    "galeWarning": []
+  },
+  {
+    "validTime": "2026-09-28T15:00:00+09:00",
+    "advancedHours": 45,
+    "lat": 26.7,
+    "lon": 130.9,
+    "circleRadiusKm": 155,
+    "pressureHpa": 960,
+    "maxWindMs": 40,
+    "stormWarning": [
+      {
+        "area": "全域",
+        "rangeKm": 240
+      }
+    ],
+    "galeWarning": []
+  },
+  {
+    "validTime": "2026-09-29T15:00:00+09:00",
+    "advancedHours": 69,
+    "lat": 27.8,
+    "lon": 133.2,
+    "circleRadiusKm": 220,
+    "pressureHpa": 960,
+    "maxWindMs": 40,
+    "stormWarning": [
+      {
+        "area": "全域",
+        "rangeKm": 310
+      }
+    ],
+    "galeWarning": []
+  },
+  {
+    "validTime": "2026-09-30T15:00:00+09:00",
+    "advancedHours": 93,
+    "lat": 28.9,
+    "lon": 135.2,
+    "circleRadiusKm": 320,
+    "pressureHpa": 965,
+    "maxWindMs": 40,
+    "stormWarning": [
+      {
+        "area": "全域",
+        "rangeKm": 420
+      }
+    ],
+    "galeWarning": []
+  },
+  {
+    "validTime": "2026-10-01T15:00:00+09:00",
+    "advancedHours": 117,
+    "lat": 31.9,
+    "lon": 138.5,
+    "circleRadiusKm": 460,
+    "pressureHpa": 970,
+    "maxWindMs": 35,
+    "stormWarning": [
+      {
+        "area": "全域",
+        "rangeKm": 560
+      }
+    ],
+    "galeWarning": []
+  }
+]

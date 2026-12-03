@@ -1,0 +1,48 @@
+[
+  {
+    "kind": "typhoon",
+    "key": "typhoon:10",
+    "tcId": null,
+    "number": "10",
+    "name": "台風第10号",
+    "englishName": "SANBA",
+    "lat": 20.5,
+    "lon": 130,
+    "pressureHpa": 985,
+    "maxWindMs": 35,
+    "lines": [
+      "・台風第10号"
+    ],
+    "fields": {
+      "englishName": "SANBA",
+      "maxWindSpeed": 35,
+      "name": "台風第10号",
+      "position": "北緯20.5度 東経130.0度付近",
+      "pressure": 985,
+      "typhoonNumber": "10"
+    },
+    "forecast": null,
+    "time": ""
+  },
+  {
+    "kind": "typhoon",
+    "key": "typhoon:熱帯低気圧a",
+    "tcId": null,
+    "number": null,
+    "name": "熱帯低気圧a",
+    "englishName": null,
+    "lat": null,
+    "lon": null,
+    "pressureHpa": 1002,
+    "maxWindMs": null,
+    "lines": [
+      "・熱帯低気圧a"
+    ],
+    "fields": {
+      "centerPressure": 1002,
+      "name": "熱帯低気圧a"
+    },
+    "forecast": null,
+    "time": ""
+  }
+]
